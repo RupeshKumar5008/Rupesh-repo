@@ -10,12 +10,6 @@ A bilingual Hindi and English guide that helps people find information about Bih
 - **Source code:** [RupeshKumar5008/bihar-sahayak](https://github.com/RupeshKumar5008/bihar-sahayak)
 - **Technology:** React and Vite for the public site; optional Spring Boot, FastAPI, PostgreSQL, and Docker Compose developer stack.
 
-## Other project: Digital Movie Ticket Portal
-
-This repository also contains a movie-ticket booking application with a React frontend, Spring Boot API, MySQL database, authentication, seat holds, and concurrency-safe booking. **It is a credited learning copy**, based on [SAI-SRINIVAS-P/DIGITAL-MOVIE-TICKET-PORTAL](https://github.com/SAI-Srinivas-P/DIGITAL-MOVIE-TICKET-PORTAL). See the original source and the included MIT license before describing your own contributions.
-
----
-
 > **Learning copy and attribution:** This repository contains code copied from [SAI-SRINIVAS-P/DIGITAL-MOVIE-TICKET-PORTAL](https://github.com/SAI-Srinivas-P/DIGITAL-MOVIE-TICKET-PORTAL), originally published by SAI-SRINIVAS-P under the MIT License. The original source and history remain at that link; the MIT license is included here. Treat this as a starting point and document your own changes before presenting it as your personal project.
 
 <div align="center">
