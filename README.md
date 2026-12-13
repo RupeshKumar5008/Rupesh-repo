@@ -1,3 +1,21 @@
+# Rupesh Kumar — Project Portfolio
+
+This page highlights my current project work.
+
+## Featured project: Bihar Sahayak
+
+A bilingual Hindi and English guide that helps people find information about Bihar government services and continue to the relevant official department website. It includes service search, step-by-step guides, browser-based question matching, voice search in supported browsers, and source review dates.
+
+- **Live demo:** [Bihar Sahayak](https://rupeshkumar5008.github.io/bihar-sahayak/)
+- **Source code:** [RupeshKumar5008/bihar-sahayak](https://github.com/RupeshKumar5008/bihar-sahayak)
+- **Technology:** React and Vite for the public site; optional Spring Boot, FastAPI, PostgreSQL, and Docker Compose developer stack.
+
+## Other project: Digital Movie Ticket Portal
+
+This repository also contains a movie-ticket booking application with a React frontend, Spring Boot API, MySQL database, authentication, seat holds, and concurrency-safe booking. **It is a credited learning copy**, based on [SAI-SRINIVAS-P/DIGITAL-MOVIE-TICKET-PORTAL](https://github.com/SAI-Srinivas-P/DIGITAL-MOVIE-TICKET-PORTAL). See the original source and the included MIT license before describing your own contributions.
+
+---
+
 > **Learning copy and attribution:** This repository contains code copied from [SAI-SRINIVAS-P/DIGITAL-MOVIE-TICKET-PORTAL](https://github.com/SAI-Srinivas-P/DIGITAL-MOVIE-TICKET-PORTAL), originally published by SAI-SRINIVAS-P under the MIT License. The original source and history remain at that link; the MIT license is included here. Treat this as a starting point and document your own changes before presenting it as your personal project.
 
 <div align="center">
